@@ -1,0 +1,6 @@
+body{display:grid;grid-template-columns:155px 1fr auto;gap:22px;margin:20px;font:15px Arial;color:#222}
+select{display:block;width:100%;margin-top:10px}option,td,th,button{padding:5px}
+td,th{border:1px solid #aaa;text-align:center}table{border-collapse:collapse}
+tr.active{background:#dfefe4}button{margin:3px}svg{display:block;width:100%;max-width:560px}
+pre{overflow:auto}main{min-width:0}h3{font-size:15px}
+@media(max-width:760px){body{display:block}select{height:90px}}
